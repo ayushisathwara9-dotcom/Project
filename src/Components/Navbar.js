@@ -25,7 +25,7 @@ const Navbar = () => {
       <ul className="list">
         {/* Gujarati */}
         <li className="dropdown">
-          <Link to="/gujarati" className="nav-link">guj</Link>
+          <Link to="/gujarati" className="nav-link">Gujrati</Link>
           {/* NOTE: {menu == ... && ...} Use NATHI karvu, direct likhavanu */}
           <ul className="dropdown-menu">
             <li><Link to="/rings">Rings</Link></li>
