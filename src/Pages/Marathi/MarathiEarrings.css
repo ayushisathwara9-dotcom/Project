@@ -1,0 +1,112 @@
+.mar-ear-container{
+padding:40px;
+background:linear-gradient(to right, #f6ddf1, #fbecdb);
+}
+
+.mar-ear-title{
+text-align:center;
+font-size:30px;
+margin-bottom:30px;
+font-weight:bold;
+color: black;
+}
+
+/* GRID */
+.mar-ear-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:50px;
+max-width:1400px;
+margin:auto;
+}
+
+
+/* CARD */
+.mar-ear-card{
+background:white;
+padding:15px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+transition:0.3s ease;
+position:relative;
+}
+
+.mar-ear-card:hover{
+transform:translateY(-6px);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.mar-ear-img{
+position:relative;
+overflow:hidden;
+border-radius:10px;
+}
+
+.mar-ear-img img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s;
+}
+
+.mar-ear-card:hover .mar-ear-img img{
+transform:scale(1.05);
+}
+
+/* WISHLIST */
+.mar-ear-wishlist{
+position:absolute;
+top:10px;
+right:10px;
+background:white;
+padding:6px 8px;
+border-radius:50%;
+cursor:pointer;
+box-shadow:0 2px 8px rgba(0,0,0,0.2);
+font-size:14px;
+transition:0.2s;
+}
+
+.mar-ear-wishlist:hover{
+transform:scale(1.1);
+}
+
+/* TEXT */
+.mar-ear-card h3{
+font-size:18px;
+margin:10px 0 5px;
+text-align: center;
+}
+
+.price{
+color:#e63946;
+font-weight:bold;
+margin-bottom:5px;
+text-align: center;
+}
+
+.desc{
+font-size:16px;
+color:#666;
+margin-bottom:12px;
+text-align: center;
+}
+
+/* BUTTON */
+.mar-ear-cart{
+width:100%;
+padding:10px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-weight:500;
+transition:0.3s;
+}
+
+.mar-ear-cart:hover{
+background:#e63950;
+}

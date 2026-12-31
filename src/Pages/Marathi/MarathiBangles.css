@@ -1,0 +1,98 @@
+.mar-ban-container{
+padding:40px;
+background:linear-gradient(to right, #f6ddf1, #fbecdb);
+}
+
+.mar-ban-title{
+text-align:center;
+font-size:28px;
+margin-bottom:30px;
+font-weight:bold;
+color: black;
+}
+
+.mar-ban-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:50px;
+max-width:1400px;
+margin:auto;
+}
+
+.mar-ban-card{
+background:white;
+padding:15px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+transition:0.3s ease;
+}
+
+.mar-ban-card:hover{
+transform:translateY(-6px);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.mar-ban-img{
+position:relative;
+overflow:hidden;
+border-radius:10px;
+}
+
+.mar-ban-img img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s;
+}
+
+.mar-ban-card:hover .mar-ban-img img{
+transform:scale(1.05);
+}
+
+.mar-ban-wishlist{
+position:absolute;
+top:10px;
+right:10px;
+background:white;
+padding:6px 8px;
+border-radius:50%;
+cursor:pointer;
+box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.mar-ban-wishlist:hover{
+transform:scale(1.1);
+}
+
+.mar-ban-card h3{
+font-size:18px;
+margin:12px 0 5px;
+text-align: center;
+}
+
+.price{
+font-weight:600;
+margin-bottom:5px;
+}
+
+.desc{
+font-size:16px;
+color:#666;
+margin-bottom:12px;
+}
+
+.mar-ban-cart{
+width:100%;
+padding:10px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.mar-ban-cart:hover{
+background:#e63950;
+}

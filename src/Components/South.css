@@ -1,0 +1,39 @@
+.south-container{
+max-width:1000px;
+margin:auto;
+padding:40px;
+font-family:"Poppins", sans-serif;
+line-height:1.7;
+color:#333;
+}
+
+h1{
+text-align:center;
+color:#8b0000;
+font-size:36px;
+margin-bottom:25px;
+}
+
+.intro{
+text-align:center;
+font-size:18px;
+margin-bottom:30px;
+}
+
+section{
+background:#fff6f0;
+padding:20px;
+border-radius:10px;
+margin-bottom:20px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+section h2{
+color:#b22222;
+margin-bottom:10px;
+}
+
+section p{
+font-size:16px;
+margin-bottom:8px;
+}

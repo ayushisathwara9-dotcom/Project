@@ -1,0 +1,47 @@
+.search-bar {
+   position: relative;
+}
+
+.search-bar input {
+  padding: 6px 35px 12px 10px; /* thinner and compact */
+  margin: auto;
+  border-radius: 20px;
+  border: 2px solid rgba(255, 215, 0, 0.4); /* subtle gold border */
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  width: 200px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.search-bar input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.search-bar input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffd700; /* gold on focus */
+  width: 230px;
+}
+
+.search-bar button {
+  position: absolute;
+  right: 6px;
+  top: 30%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.search-bar button img {
+  width: 20px;
+  filter: brightness(1) invert(1);
+  transition: transform 0.2s ease;
+}
+
+.search-bar button img:hover {
+  transform: scale(1.1);
+}

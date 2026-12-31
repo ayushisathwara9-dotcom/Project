@@ -1,0 +1,99 @@
+.south-ring-container{
+padding:40px 20px;
+background:linear-gradient(to right, #eee6bf, #ca809b);
+text-align:center;
+}
+
+.south-ring-title{
+font-size:30px;
+margin-bottom:30px;
+color:black;
+font-weight:600;
+letter-spacing:1px;
+}
+
+.south-ring-grid{
+display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.south-ring-card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.south-ring-card:hover{
+transform:translateY(-6px);
+}
+
+.south-ring-img-box{
+width:100%;
+height:220px;
+overflow:hidden;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.south-ring-img-box img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.4s;
+}
+
+.south-ring-card:hover img{
+transform:scale(1.08);
+}
+
+.south-ring-card h3{
+font-size:18px;
+margin:10px 0;
+color:#333;
+}
+
+.south-ring-price{
+color:#b8860b;
+font-weight:600;
+margin-bottom:12px;
+}
+
+.south-ring-btns{
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+.south-cart-btn{
+padding:8px 14px;
+border:none;
+background:#8b0000;
+color:white;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.south-cart-btn:hover{
+background:#a80000;
+}
+
+.south-wish-btn{
+padding:8px 12px;
+border:none;
+background:#f1f1f1;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+.south-wish-btn:hover{
+background:#ffd6d6;
+color:red;
+}

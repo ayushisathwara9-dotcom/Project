@@ -1,0 +1,99 @@
+/* CONTAINER */
+.marathi-ring-container {
+  padding: 70px 30px;
+  background:linear-gradient(to right, #f6ddf1, #fbecdb);
+  text-align: center;
+}
+
+/* TITLE */
+.marathi-ring-title {
+  font-size: 35px;
+  margin-bottom: 40px;
+  color: black;
+  font-weight: bold;
+}
+
+/* GRID */
+.marathi-ring-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* CARD */
+.marathi-ring-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.marathi-ring-card:hover {
+  border-color: #ff6b6b; /* 🔥 unique border highlight */
+  transform: translateY(-6px);
+}
+
+/* IMAGE */
+.marathi-ring-img {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.marathi-ring-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* WISHLIST */
+.marathi-wishlist {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #fff;
+  padding: 5px 7px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* TEXT */
+.marathi-ring-card h3 {
+  font-size: 19px;
+  margin: 10px 0 5px;
+}
+
+/* PRICE */
+.price {
+  color: #e63946;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* DESC */
+.desc {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+.marathi-cart {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: rgb(223, 122, 122);
+  color: #fff;
+  cursor: pointer;
+}
+
+.marathi-cart:hover {
+  background: #e63946;
+}

@@ -1,0 +1,112 @@
+/* MAIN CONTAINER */
+.marwadi-rings-container {
+  padding: 70px 40px;
+background:linear-gradient(to right, #d5b9d3, #e9f9fb);
+ text-align: center;
+}
+
+/* HEADING */
+.marwadi-rings-title {
+  font-size: 32px;
+  margin-bottom: 50px;
+  color: #2b2b2b;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+/* GRID */
+.marwadi-rings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* CARD */
+.marwadi-ring-card {
+  background: #fff;
+  padding: 17px;
+  border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.marwadi-ring-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12); /* 🔥 thodu premium */
+}
+
+/* IMAGE */
+.marwadi-ring-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+/* only slight zoom (no fullscreen) */
+.marwadi-ring-card:hover .marwadi-ring-image {
+  transform: scale(1.05);
+}
+
+/* TITLE */
+.marwadi-ring-name {
+  font-size: 19px;
+  margin: 10px 0;
+  color: #333;
+}
+
+/* PRICE */
+.marwadi-ring-price {
+  color: #e63946;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* DESCRIPTION */
+.marwadi-ring-desc {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+/* BUTTON GROUP */
+.marwadi-btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* BUTTON */
+.marwadi-btn {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* CART */
+.marwadi-cart-btn {
+  background-color: #ff6b6b;
+  color: #fff;
+}
+
+.marwadi-cart-btn:hover {
+  background-color: #e63946;
+}
+
+/* WISHLIST */
+.marwadi-wishlist-btn {
+  background-color: #ffd166;
+}
+
+.marwadi-wishlist-btn:hover {
+  background-color: #ffb703;
+}

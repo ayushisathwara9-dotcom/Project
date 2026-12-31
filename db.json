@@ -1,0 +1,96 @@
+{
+  "products":[
+
+    {
+      "id":1,
+      "title":"Gold Diamond Ring",
+      "category":"Ring",
+      "price":1200,
+      "rating":4.5,
+      "image":"https://i.imgur.com/1RING.jpg",
+      "quantity":1
+    },
+    {
+      "id":2,
+      "title":"Kundan Bridal Ring",
+      "category":"Ring",
+      "price":950,
+      "rating":4.2,
+      "image":"https://i.imgur.com/2RING.jpg",
+      "quantity":1
+    },
+    {
+      "id":3,
+      "title":"Traditional Gold Necklace",
+      "category":"Necklace",
+      "price":3200,
+      "rating":4.7,
+      "image":"https://i.imgur.com/1NECK.jpg",
+      "quantity":1
+    },
+    {
+      "id":4,
+      "title":"Kundan Bridal Necklace",
+      "category":"Necklace",
+      "price":4500,
+      "rating":4.8,
+      "image":"https://i.imgur.com/2NECK.jpg",
+      "quantity":1
+    },
+    {
+      "id":5,
+      "title":"Pearl Drop Earrings",
+      "category":"Earrings",
+      "price":600,
+      "rating":4.3,
+      "image":"https://i.imgur.com/1EAR.jpg",
+      "quantity":1
+    },
+    {
+      "id":6,
+      "title":"Gold Jhumka Earrings",
+      "category":"Earrings",
+      "price":850,
+      "rating":4.6,
+      "image":"https://i.imgur.com/2EAR.jpg",
+      "quantity":1
+    },
+    {
+      "id":7,
+      "title":"Traditional Gold Bangles",
+      "category":"Bangles",
+      "price":2100,
+      "rating":4.4,
+      "image":"https://i.imgur.com/1BAN.jpg",
+      "quantity":1
+    },
+    {
+      "id":8,
+      "title":"Kundan Designer Bangles",
+      "category":"Bangles",
+      "price":2500,
+      "rating":4.6,
+      "image":"https://i.imgur.com/2BAN.jpg",
+      "quantity":1
+    },
+    {
+      "id":9,
+      "title":"Silver Traditional Anklet",
+      "category":"Anklet",
+      "price":700,
+      "rating":4.3,
+      "image":"https://i.imgur.com/1ANK.jpg",
+      "quantity":1
+    },
+    {
+      "id":10,
+      "title":"Oxidised Designer Anklet",
+      "category":"Anklet",
+      "price":550,
+      "rating":4.1,
+      "image":"https://i.imgur.com/2ANK.jpg",
+      "quantity":1
+    }
+
+  ]
+}

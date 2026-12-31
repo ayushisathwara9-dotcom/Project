@@ -1,0 +1,97 @@
+.south-neck-container{
+padding:40px 20px;
+background:linear-gradient(to right, #eee6bf, #ca809b);
+text-align:center;
+}
+
+.south-neck-title{
+font-size:30px;
+margin-bottom:30px;
+color:black;
+font-weight:600;
+}
+
+.south-neck-grid{
+display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.south-neck-card{
+background:white;
+padding:18px;
+border-radius:12px;
+box-shadow:0 4px 14px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.south-neck-card:hover{
+transform:translateY(-6px);
+}
+
+.south-neck-img{
+width:100%;
+height:270px;
+overflow:hidden;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.south-neck-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.4s;
+}
+
+.south-neck-card:hover img{
+transform:scale(1.08);
+}
+
+.south-neck-card h3{
+font-size:18px;
+margin:10px 0;
+color:#333;
+}
+
+.south-neck-price{
+color:#b8860b;
+font-weight:600;
+margin-bottom:12px;
+}
+
+.south-neck-btns{
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+.south-neck-cart{
+padding:8px 14px;
+border:none;
+background:#7b1113;
+color:white;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.south-neck-cart:hover{
+background:#a4161a;
+}
+
+.south-neck-wish{
+padding:8px 12px;
+border:none;
+background:#f1f1f1;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.south-neck-wish:hover{
+background:#ffd6d6;
+color:red;
+}

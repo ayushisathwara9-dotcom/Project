@@ -1,0 +1,81 @@
+/* ===== Wishlist Page ===== */
+
+.wishlist-container{
+  padding:40px 5%;
+  background:#F5E1D3;
+  min-height:100vh;
+}
+
+.wishlist-title{
+  text-align:center;
+  font-size:34px;
+  color:#4B2E05;
+  margin-bottom:40px;
+  font-family:'Poppins',sans-serif;
+}
+
+/* ===== Grid Layout ===== */
+
+.wishlist-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
+}
+
+/* ===== Card ===== */
+
+.wishlist-card{
+  background:white;
+  border-radius:10px;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+  transition:all 0.3s ease;
+}
+
+.wishlist-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ===== Image ===== */
+
+.wishlist-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+
+/* ===== Text ===== */
+
+.wishlist-card h3{
+  font-size:18px;
+  color:#4B2E05;
+  margin:8px 0;
+}
+
+.wishlist-price{
+  color:#9C4A23;
+  font-size:17px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+/* ===== Remove Button ===== */
+
+.remove-btn{
+  background:#9C4A23;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:14px;
+  transition:0.3s;
+}
+
+.remove-btn:hover{
+  background:#7a3618;
+}

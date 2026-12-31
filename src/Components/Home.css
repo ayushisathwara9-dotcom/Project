@@ -1,0 +1,130 @@
+/* Hero Section Styles */
+.hero-container {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+  font-family: 'Playfair Display', serif;
+  
+}
+
+/* Background Image */
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+  transition: transform 0.5s ease;
+}
+.hero-image:hover {
+  transform: scale(1.05);
+}
+
+/* Overlay Text Box */
+.hero-overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+
+  /* IMPORTANT PART */
+  padding-left:7%;   /* પહેલા 8% હતું – હવે text image થી દૂર રહેશે */
+  max-width:700px;
+
+  background:linear-gradient(90deg, rgba(0,0,0,0.6) 25%, rgba(0,0,0,0) 85%);
+}
+/* Title */
+.hero-title {
+  font-size:3.2rem;
+  max-width: 650px;
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 2.5rem;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #FAD7A1, #E6B980);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  max-width:550px;
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+  color: #dfbcdb;
+  max-width:450px;
+}
+
+/* Buttons */
+.hero-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-cta {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+/* Primary Button */
+.hero-cta.primary {
+  background: linear-gradient(90deg, #D4AF37, #F8E473);
+  color: #3e2e00;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+}
+
+.hero-cta.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.6);
+}
+
+/* Secondary Button */
+.hero-cta.secondary {
+  background: transparent;
+  border: 2px solid #FAD7A1;
+  color: #fff;
+}
+
+.hero-cta.secondary:hover {
+  background: rgba(250, 215, 161, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-overlay {
+    align-items: center;
+    text-align: center;
+    padding-left: 0;
+    padding: 20px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-cta {
+    width: 100%;
+  }
+}
