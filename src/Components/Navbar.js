@@ -18,7 +18,7 @@ const Navbar = () => {
     <div className="navbar">
       <div className="logo">
         <Link to="/" className="header-top">
-          <span className="logo">KANISHA</span>
+          <span className="logo">NIDHI BUDHI NATHUI</span>
         </Link>
       </div>
 
